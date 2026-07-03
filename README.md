@@ -220,7 +220,7 @@ Potential future improvements:
 ## Clone Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone <https://github.com/JIVANSH25/secure-blog-platform.git>
 ```
 
 ---
